@@ -1,0 +1,85 @@
+{
+  "file": "mouse044_task1_annotator1.mp4",
+  "num_frames": 3394,
+  "labels": {
+    "0": {
+      "mount": [
+        {
+          "start": 0,
+          "end": 54,
+          "present": true
+        },
+        {
+          "start": 55,
+          "end": 501,
+          "present": false
+        },
+        {
+          "start": 502,
+          "end": 645,
+          "present": true
+        }
+      ]
+    },
+    "1": {
+      "mount": [
+        {
+          "start": 194,
+          "end": 247,
+          "present": false
+        },
+        {
+          "start": 278,
+          "end": 368,
+          "present": false
+        },
+        {
+          "start": 505,
+          "end": 656,
+          "present": true
+        }
+      ]
+    }
+  },
+  "unfragmented_labels": {
+    "0": {
+      "mount": [
+        {
+          "start": 0,
+          "end": 54,
+          "present": true
+        },
+        {
+          "start": 55,
+          "end": 501,
+          "present": false
+        },
+        {
+          "start": 502,
+          "end": 645,
+          "present": true
+        }
+      ]
+    },
+    "1": {
+      "mount": [
+        {
+          "start": 194,
+          "end": 247,
+          "present": false
+        },
+        {
+          "start": 278,
+          "end": 368,
+          "present": false
+        },
+        {
+          "start": 505,
+          "end": 656,
+          "present": true
+        }
+      ]
+    }
+  },
+  "labeler": "locha"
+}

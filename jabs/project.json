@@ -1,0 +1,45 @@
+{
+  "behavior": {
+    "mount": {
+      "balance_labels": false,
+      "cm_units": 0,
+      "fft": true,
+      "segmentation": false,
+      "social": true,
+      "static_objects": {
+        "corners": false,
+        "food_hopper": false,
+        "lixit": false
+      },
+      "symmetric_behavior": false,
+      "window": true,
+      "window_size": 3
+    }
+  },
+  "defaults": {
+    "balance_labels": false,
+    "cm_units": 0,
+    "fft": true,
+    "segmentation": false,
+    "social": true,
+    "static_objects": {
+      "corners": false,
+      "food_hopper": false,
+      "lixit": false
+    },
+    "symmetric_behavior": false,
+    "window": true,
+    "window_size": 5
+  },
+  "selected_behavior": "mount",
+  "version": "0.34.3",
+  "video_files": {
+    "mouse044_task1_annotator1.mp4": {
+      "identities": 2
+    }
+  },
+  "window_sizes": [
+    3,
+    5
+  ]
+}
